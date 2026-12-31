@@ -1,0 +1,101 @@
+{
+  "schema": "character-physics-1",
+  "paths": {
+    "volume": "<CORE_DIR>/<VOLUME>",
+    "embedding": "<CORE_DIR>/<EMBEDDING>",
+    "anchors": "<CORE_DIR>/<ANCHORS>",
+    "mls": "<CORE_DIR>/<MLS>",
+    "envelope": "<CORE_DIR>/<ENVELOPE>",
+    "skin_shell": "<CORE_DIR>/<SKIN_SHELL>",
+    "outer_shells": "<CORE_DIR>/<OUTER_SHELLS>",
+    "anatomy": "<CORE_DIR>/<ANATOMY>",
+    "rig_map": "<CORE_DIR>/<RIG_MAP>"
+  },
+  "simulation": {
+    "fps": 20,
+    "substeps": 4,
+    "gravity_m_s2": 9.81,
+    "density": 1030,
+    "d_hat_m": 0.0006,
+    "friction": 0.15,
+    "kappa": 2000000000,
+    "velocity_tol": 0.004,
+    "newton": 96,
+    "line_search": 16,
+    "linear_tol": 0.003
+  },
+  "bulk": {
+    "bone_kPa": [115, 80],
+    "muscle_kPa": [49, 25, 19, 8, 5],
+    "fat_kPa": [15, 3, 3],
+    "poisson": [0.45, 0.043, 0.022, 0.017, 0.029, 0.012],
+    "soft_weight": [0.14, 0.04, 0.1],
+    "leg_muscle": [40, 0.75, 0.5, 0.3, 2],
+    "leg_fat": [15, 0.8, 0.4]
+  },
+  "epidermis": {
+    "E_Pa": 16000,
+    "nu": 0.42,
+    "density": 1000,
+    "thickness_m": 0.00045,
+    "bend_Nm": 0.00085,
+    "bond": 32000,
+    "shoulder_gain": 280
+  },
+  "knee": {
+    "cap_kPa": 63,
+    "vent": 1,
+    "spread": 1.315,
+    "relief": 0.12,
+    "patella": 1,
+    "radius": 4,
+    "retreat": 10,
+    "support": 42,
+    "force_lag": 0.77,
+    "pressure_decay": 0.994,
+    "pressure_gain": 16000
+  },
+  "seat": {
+    "friction": 0.42,
+    "shell": [10000000, 0.3, 1250, 0.0007]
+  },
+  "restore": {
+    "limb_mm": [38, 36],
+    "border_mm": [54, 47],
+    "neck_border_mm": [78, 74]
+  },
+  "stockings": {
+    "mu": 0.2,
+    "self_mu": 0.14,
+    "kappa": 2000000000,
+    "r": 0.000105,
+    "E": 195000,
+    "shear": 30,
+    "rho": 320,
+    "rate": 0.65,
+    "bend": 0.000065,
+    "shrink": 0.83,
+    "axial": 0.84,
+    "inset_mm": 0.4,
+    "floor_mm": 1.03,
+    "transfer": 0.48
+  },
+  "outer": {
+    "substeps": 7,
+    "newton": 180,
+    "velocity_tol": 0.001,
+    "linear_tol": 0.0006,
+    "rate": 0.8,
+    "materials": [
+      [600000, 4000, 290, 0.00024, 0.00016, 0.27],
+      [250000, 1000, 170, 0.00013, 0.00005, 0.22],
+      [400000, 1800, 300, 0.00019, 0.0001, 0.23],
+      [600000, 2200, 340, 0.00025, 0.00018, 0.26]
+    ]
+  },
+  "hair": {
+    "dt_s": 0.01,
+    "iterations": 4,
+    "velocity_retention": 0.84
+  }
+}
